@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects — Guild of AI</title>
+    <meta name="description" content="Selected projects by Joseph Flanagan of Guild of AI: The Empire multi-agent security system, the Florence n8n assistant, and Joink source-linked web research.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="container nav-inner">
+            <a href="/" class="nav-logo">
+                <span class="logo-icon">⚒</span> Guild of AI
+            </a>
+            <div class="nav-links">
+                <a href="/#services">Services</a>
+                <a href="/about">About</a>
+                <a href="/projects" aria-current="page">Projects</a>
+                <a href="/#contact" class="btn btn-sm">Let's talk</a>
+            </div>
+            <button class="nav-toggle" aria-label="Menu">☰</button>
+        </div>
+    </nav>
+
+    <header class="page-hero">
+        <div class="container page-hero-center">
+            <p class="hero-eyebrow">Selected projects</p>
+            <h1 class="page-title">What I've built</h1>
+            <p class="page-meta"><a href="https://github.com/josephflanagan-code" target="_blank" rel="noopener noreferrer">github.com/josephflanagan-code ↗</a></p>
+        </div>
+    </header>
+
+    <section class="section section-dark">
+        <div class="container">
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="card-image card-image-title">The Empire</div>
+                    <div class="card-body">
+                        <p class="card-kicker">Multi-agent security system</p>
+                        <h2>The Empire — privately governed agent swarm</h2>
+                        <p class="card-desc">The multi-agent system behind the <a href="/#services">AI Agent Swarm Attack Simulation</a>: it simulates attacks by hostile AI agent swarms and suggests appropriate mitigations.</p>
+                    </div>
+                </div>
+                <a class="project-card" href="https://github.com/josephflanagan-code/Florence/blob/main/zUHxnOpp3o3wTs6w-Florence_Multi_Agent_Assistant.json" target="_blank" rel="noopener noreferrer">
+                    <img class="card-image" src="assets/n8n-assistant-1.avif" alt="Florence multi-agent n8n workflow">
+                    <div class="card-body">
+                        <p class="card-kicker">n8n workflow</p>
+                        <h2>Florence — email, calendar &amp; transcription agent</h2>
+                        <p class="card-desc">Multi-agent n8n assistant · <span class="card-link">view on GitHub ↗</span></p>
+                    </div>
+                </a>
+                <a class="project-card" href="https://joink-bice.vercel.app" target="_blank" rel="noopener noreferrer">
+                    <div class="card-image" style="background-image:url('assets/joink-screenshot.jpg');background-size:cover;background-position:top center"></div>
+                    <div class="card-body">
+                        <p class="card-kicker">Client MVP</p>
+                        <h2>Joink — source-linked web research</h2>
+                        <p class="card-desc">Scrapes public webpages into structured, citation-backed AI answers · <span class="card-link">joink-bice.vercel.app ↗</span></p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section page-next">
+        <div class="container">
+            <p class="section-sub">Need something built, and built safely from day one?</p>
+            <a href="/#contact" class="btn btn-lg">Let's talk</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <span class="logo-icon">⚒</span> Guild of AI Ltd
+            </div>
+            <div class="footer-links">
+                <a href="/privacy">Privacy Policy</a>
+                <a href="/terms">Terms of Service</a>
+                <a href="/cookies">Cookie Policy</a>
+            </div>
+            <div class="footer-legal">
+                <p>© 2026 Guild of AI Ltd. All rights reserved.</p>
+                <p>Company No. 17031899 | Registered in England and Wales.</p>
+                <p>Registered office: Hoxton Mix, London.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cookie Consent Banner -->
+    <div class="cookie-banner" id="cookieBanner">
+        <div class="container cookie-inner">
+            <p>We use essential cookies to make this site work. No tracking, no ads. <a href="/cookies">Learn more</a></p>
+            <button class="btn btn-sm" onclick="document.getElementById('cookieBanner').style.display='none'; localStorage.setItem('cookies-accepted','1');">Accept</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>if(localStorage.getItem('cookies-accepted')) document.getElementById('cookieBanner').style.display='none';</script>
+</body>
+</html>
